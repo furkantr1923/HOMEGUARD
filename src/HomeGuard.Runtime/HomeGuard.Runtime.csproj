@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\HomeGuard.Storage\HomeGuard.Storage.csproj" />
+    <ProjectReference Include="..\HomeGuard.DeviceRegistry\HomeGuard.DeviceRegistry.csproj" />
+    <ProjectReference Include="..\HomeGuard.NetworkDiscovery\HomeGuard.NetworkDiscovery.csproj" />
+    <ProjectReference Include="..\HomeGuard.NetworkMonitoring\HomeGuard.NetworkMonitoring.csproj" />
+    <ProjectReference Include="..\HomeGuard.RouterIntegrations\HomeGuard.RouterIntegrations.csproj" />
+    <ProjectReference Include="..\HomeGuard.DeviceAdapters\HomeGuard.DeviceAdapters.csproj" />
+    <ProjectReference Include="..\HomeGuard.HomeAssistant\HomeGuard.HomeAssistant.csproj" />
+    <ProjectReference Include="..\HomeGuard.Mqtt\HomeGuard.Mqtt.csproj" />
+    <ProjectReference Include="..\HomeGuard.Onvif\HomeGuard.Onvif.csproj" />
+    <ProjectReference Include="..\HomeGuard.SmartHome\HomeGuard.SmartHome.csproj" />
+    <ProjectReference Include="..\HomeGuard.Notifications\HomeGuard.Notifications.csproj" />
+    <ProjectReference Include="..\HomeGuard.Security\HomeGuard.Security.csproj" />
+    <ProjectReference Include="..\HomeGuard.Automation\HomeGuard.Automation.csproj" />
+    <ProjectReference Include="..\HomeGuard.Scheduler\HomeGuard.Scheduler.csproj" />
+    <ProjectReference Include="..\HomeGuard.Reporting\HomeGuard.Reporting.csproj" />
+    <ProjectReference Include="..\HomeGuard.Core\HomeGuard.Core.csproj" />
+  </ItemGroup>
+</Project>

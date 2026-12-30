@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\HomeGuard.Core\HomeGuard.Core.csproj" />
+    <ProjectReference Include="..\HomeGuard.NetworkDiscovery\HomeGuard.NetworkDiscovery.csproj" />
+  </ItemGroup>
+</Project>
