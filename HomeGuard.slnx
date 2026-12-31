@@ -2,6 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/HomeGuard.Automation/HomeGuard.Automation.csproj" />
     <Project Path="src/HomeGuard.Core/HomeGuard.Core.csproj" />
+    <Project Path="src/HomeGuard.Desktop/HomeGuard.Desktop.csproj" />
     <Project Path="src/HomeGuard.DeviceAdapters/HomeGuard.DeviceAdapters.csproj" />
     <Project Path="src/HomeGuard.DeviceRegistry/HomeGuard.DeviceRegistry.csproj" />
     <Project Path="src/HomeGuard.HomeAssistant/HomeGuard.HomeAssistant.csproj" />

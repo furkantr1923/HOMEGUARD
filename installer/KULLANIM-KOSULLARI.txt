@@ -1,0 +1,10 @@
+HOMEGUARD KULLANIM KOŞULLARI
+
+Telif Hakkı © 2026 Furkan Baykal. Tüm hakları saklıdır.
+
+1. HomeGuard'ı yalnızca sahibi olduğunuz ya da yönetme yetkiniz bulunan ağlarda, cihazlarda ve kameralarda kullanın.
+2. Kamera kaydı yapıyorsanız çekilen kişileri bilgilendirmek ve ilgili mevzuata uymak sizin sorumluluğunuzdadır.
+3. Güvenlik puanı yapılandırma göstergesidir; ağınızın güvenli olduğunu garanti etmez.
+4. HomeGuard bir alarm, yangın ya da can güvenliği sistemi değildir; bu amaçlarla tek başına kullanılmamalıdır.
+5. Verileriniz bu bilgisayarda saklanır. Düzenli yedek almanız önerilir.
+6. Yazılım "olduğu gibi" sunulur. İzinsiz çoğaltılamaz, değiştirilemez ve dağıtılamaz.

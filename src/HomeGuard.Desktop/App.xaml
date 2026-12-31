@@ -1,0 +1,6 @@
+<Application x:Class="HomeGuard.Desktop.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources><ResourceDictionary><ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HomeGuard;component/Themes/Dark.xaml"/><ResourceDictionary Source="/HomeGuard;component/Themes/Icons.xaml"/><ResourceDictionary Source="/HomeGuard;component/Themes/Theme.xaml"/><ResourceDictionary Source="/HomeGuard;component/Views/Extra.xaml"/>
+        <ResourceDictionary Source="/HomeGuard;component/Views/HomeViews.xaml"/><ResourceDictionary Source="/HomeGuard;component/Views/NetworkViews.xaml"/><ResourceDictionary Source="/HomeGuard;component/Views/ManageViews.xaml"/><ResourceDictionary Source="/HomeGuard;component/Views/SetupViews.xaml"/>
+    </ResourceDictionary.MergedDictionaries></ResourceDictionary></Application.Resources>
+</Application>

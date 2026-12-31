@@ -4,7 +4,7 @@
 # Kullanım: sanal-ag.sh baslat <Simulators klasörü> | durdur
 set -e
 NET=192.168.50; BR=hgbr0
-stop() { for n in $(ip netns list | awk '/^hg-/{print $1}'); do for p in $(ip netns pids "$n"); do kill "$p" 2>/dev/null || true; done; ip netns del "$n"; done; ip link del $BR 2>/dev/null || true; }
+stop() { for n in $(ip netns list | awk '/^hg-/{print $1}'); do for p in $(ip netns pids "$n"); do kill "$p" 2>/dev/null || true; done; ip netns del "$n" 2>/dev/null || true; done; for v in $(ip -o link show master $BR 2>/dev/null | awk -F'[ @:]+' '{print $2}'); do ip link del "$v" 2>/dev/null || true; done; ip link del $BR 2>/dev/null || true; }
 if [ "$1" = durdur ]; then stop; exit 0; fi
 SIM=$2/HomeGuard.Simulators; stop
 ip link add $BR type bridge; ip addr add $NET.5/24 dev $BR; ip link set $BR up; ip route replace 224.0.0.0/4 dev $BR
